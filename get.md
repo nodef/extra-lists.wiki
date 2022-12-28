@@ -1,12 +1,4 @@
-Gets value at key.
-[:package:](https://www.npmjs.com/package/@extra-lists/get)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/get)
-[:vhs:](https://asciinema.org/a/340761)
-[:moon:](https://www.npmjs.com/package/@extra-lists/get.min)
-[:scroll:](https://unpkg.com/@extra-lists/get/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Get value at key.
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
@@ -14,20 +6,20 @@ Gets value at key.
 <br>
 
 ```javascript
-lists.get(x, k);
+function get(x, k)
 // x: lists
 // k: key
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd'], [2, 4, 6, 8]];
-lists.get(x, 'b');
-// 4
+xlists.get(x, 'b');
+// → 4
 
-lists.get(x, 'd');
-// 8
+xlists.get(x, 'd');
+// → 8
 ```
 
 <br>
@@ -39,6 +31,7 @@ lists.get(x, 'd');
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
+
 
 [get]: https://github.com/nodef/extra-lists/wiki/get
 [set]: https://github.com/nodef/extra-lists/wiki/set

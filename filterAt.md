@@ -1,32 +1,24 @@
-Gets lists with given keys.
-[:package:](https://www.npmjs.com/package/@extra-lists/filter-at)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/filter-at)
-[:vhs:](https://asciinema.org/a/340755)
-[:moon:](https://www.npmjs.com/package/@extra-lists/filter-at.min)
-[:scroll:](https://unpkg.com/@extra-lists/filter-at/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Keep entries with given keys.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-lists.filterAt(x, ks);
+function filterAt(x, ks)
 // x:  lists
 // ks: keys
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-lists.filterAt(x, ['a', 'c', 'e']);
-// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
+xlists.filterAt(x, ['a', 'c', 'e']);
+// → [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 
-lists.filterAt(x, ['b', 'd']);
-// [ [ 'b', 'd' ], [ 2, 4 ] ]
+xlists.filterAt(x, ['b', 'd']);
+// → [ [ 'b', 'd' ], [ 2, 4 ] ]
 ```
 
 <br>
@@ -49,6 +41,7 @@ lists.filterAt(x, ['b', 'd']);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [filterAt]: https://github.com/nodef/extra-lists/wiki/filterAt
 [map]: https://github.com/nodef/extra-lists/wiki/map

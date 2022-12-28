@@ -1,34 +1,26 @@
-Gives entries of lists not present in another.
-[:package:](https://www.npmjs.com/package/@extra-lists/difference)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/difference)
-[:vhs:](https://asciinema.org/a/340750)
-[:moon:](https://www.npmjs.com/package/@extra-lists/difference.min)
-[:scroll:](https://unpkg.com/@extra-lists/difference/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Obtain entries not present in another lists.
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 <br>
 
 ```javascript
-lists.difference(x, y);
+function difference(x, y)
 // x: lists
 // y: another lists
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
 var y = [['b', 'd'], [2, 4]];
-lists.difference(x, y).map(c => [...c]);
-// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
+xlists.difference(x, y).map(c => [...c]);
+// → [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 
 var y = [['b', 'd'], [-2, -4]];
-lists.difference(x, y).map(c => [...c]);
-// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
+xlists.difference(x, y).map(c => [...c]);
+// → [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 ```
 
 <br>
@@ -44,6 +36,7 @@ lists.difference(x, y).map(c => [...c]);
 - [_.differenceBy: lodash](https://lodash.com/docs/4.17.15#differenceBy)
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
+
 
 [difference]: https://github.com/nodef/extra-lists/wiki/difference
 [union]: https://github.com/nodef/extra-lists/wiki/union

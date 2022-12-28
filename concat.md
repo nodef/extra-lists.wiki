@@ -1,30 +1,22 @@
-Appends entries from all lists.
-[:package:](https://www.npmjs.com/package/@extra-lists/concat)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/concat)
-[:vhs:](https://asciinema.org/a/340747)
-[:moon:](https://www.npmjs.com/package/@extra-lists/concat.min)
-[:scroll:](https://unpkg.com/@extra-lists/concat/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Append entries from all lists, preferring last.
 
 <br>
 
 ```javascript
-lists.concat(...xs);
-// xs: n lists
+function concat(...xs)
+// xs: all lists
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [['a', 'b'], [1, 2]];
 var y = [['c', 'd'], [3, 4]];
-lists.concat(x, y).map(c => [...c]);
-// [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 4 ] ]
+xlists.concat(x, y).map(c => [...c]);
+// → [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 4 ] ]
 
 var z = [['d', 'e'], [40, 50]];
-// [ [ 'a', 'b', 'c', 'd', 'd', 'e' ], [ 1, 2, 3, 4, 40, 50 ] ]
+// → [ [ 'a', 'b', 'c', 'd', 'd', 'e' ], [ 1, 2, 3, 4, 40, 50 ] ]
 ```
 
 <br>

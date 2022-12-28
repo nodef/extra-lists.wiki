@@ -1,31 +1,23 @@
-Checks if value is lists.
-[:package:](https://www.npmjs.com/package/@extra-lists/is)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/is)
-[:vhs:](https://asciinema.org/a/340765)
-[:moon:](https://www.npmjs.com/package/@extra-lists/is.min)
-[:scroll:](https://unpkg.com/@extra-lists/is/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Check if value is lists.
 
 <br>
 
 ```javascript
-lists.is(v);
+function is(v)
 // v: value
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
-lists.is([['a', 'b'], [1, 2]]);
-// true
+xlists.is([['a', 'b'], [1, 2]]);
+// → true
 
-lists.is([[], []]);
-// true
+xlists.is([[], []]);
+// → true
 
-lists.is(1);
-// false
+xlists.is(1);
+// → false
 ```
 
 <br>

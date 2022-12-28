@@ -1,49 +1,41 @@
-Breaks lists into chunks of given size.
-[:package:](https://www.npmjs.com/package/@extra-lists/chunk)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/chunk)
-[:vhs:](https://asciinema.org/a/340745)
-[:moon:](https://www.npmjs.com/package/@extra-lists/chunk.min)
-[:scroll:](https://unpkg.com/@extra-lists/chunk/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Break lists into chunks of given size.
 
 <br>
 
 ```javascript
-lists.chunk(x, [n], [s]);
+function chunk(x, n, s)
 // x: lists
-// n: chunk size (1)
-// s: chunk step (n)
+// n: chunk size [1]
+// s: chunk step [n]
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [
   ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'],
   [1, 2, 3, 4, 5, 6, 7, 8]
 ];
-lists.chunk(x, 3);
-// [
-//   [ [ 'a', 'b', 'c' ], [ 1, 2, 3 ] ],
-//   [ [ 'd', 'e', 'f' ], [ 4, 5, 6 ] ],
-//   [ [ 'g', 'h' ], [ 7, 8 ] ]
-// ]
+xlists.chunk(x, 3);
+// → [
+// →   [ [ 'a', 'b', 'c' ], [ 1, 2, 3 ] ],
+// →   [ [ 'd', 'e', 'f' ], [ 4, 5, 6 ] ],
+// →   [ [ 'g', 'h' ], [ 7, 8 ] ]
+// → ]
 
-lists.chunk(x, 2, 3);
-// [
-//   [ [ 'a', 'b' ], [ 1, 2 ] ],
-//   [ [ 'd', 'e' ], [ 4, 5 ] ],
-//   [ [ 'g', 'h' ], [ 7, 8 ] ]
-// ]
+xlists.chunk(x, 2, 3);
+// → [
+// →   [ [ 'a', 'b' ], [ 1, 2 ] ],
+// →   [ [ 'd', 'e' ], [ 4, 5 ] ],
+// →   [ [ 'g', 'h' ], [ 7, 8 ] ]
+// → ]
 
-lists.chunk(x, 4, 3);
-// [
-//   [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 4 ] ],
-//   [ [ 'd', 'e', 'f', 'g' ], [ 4, 5, 6, 7 ] ],
-//   [ [ 'g', 'h' ], [ 7, 8 ] ]
-// ]
+xlists.chunk(x, 4, 3);
+// → [
+// →   [ [ 'a', 'b', 'c', 'd' ], [ 1, 2, 3, 4 ] ],
+// →   [ [ 'd', 'e', 'f', 'g' ], [ 4, 5, 6, 7 ] ],
+// →   [ [ 'g', 'h' ], [ 7, 8 ] ]
+// → ]
 ```
 
 <br>

@@ -1,32 +1,24 @@
-Discards entries which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-lists/reject)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-lists)
-[:running:](https://npm.runkit.com/@extra-lists/reject)
-[:vhs:](https://asciinema.org/a/340786)
-[:moon:](https://www.npmjs.com/package/@extra-lists/reject.min)
-[:scroll:](https://unpkg.com/@extra-lists/reject/)
-[:newspaper:](https://nodef.github.io/extra-lists/)
-[:blue_book:](https://github.com/nodef/extra-lists/wiki/)
+Discard entries which pass a test.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-lists.reject(x, ft);
+function reject(x, ft)
 // x:  lists
 // ft: test function (v, k, x)
 ```
 
 ```javascript
-const lists = require('extra-lists');
+const xlists = require('extra-lists');
 
 var x = [['a', 'b', 'c', 'd', 'e'], [1, 2, 3, 4, 5]];
-lists.reject(x, v => v % 2 === 1);
-// [ [ 'b', 'd' ], [ 2, 4 ] ]
+xlists.reject(x, v => v % 2 === 1);
+// → [ [ 'b', 'd' ], [ 2, 4 ] ]
 
-lists.reject(x, v => v % 2 === 0);
-// [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
+xlists.reject(x, v => v % 2 === 0);
+// → [ [ 'a', 'c', 'e' ], [ 1, 3, 5 ] ]
 ```
 
 <br>
@@ -49,6 +41,7 @@ lists.reject(x, v => v % 2 === 0);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [reject]: https://github.com/nodef/extra-lists/wiki/reject
 [map]: https://github.com/nodef/extra-lists/wiki/map
